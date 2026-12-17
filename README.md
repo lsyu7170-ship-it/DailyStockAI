@@ -1,6 +1,8 @@
 # DailyStockAI｜股票研究与监测系统
 
-这是基于 [Daily Stock Analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 的本地项目快照，用于学校技术实验室招新展示。项目将行情采集、规则筛选、分析报告、跟踪告警和复盘连接起来。上游项目采用 MIT 许可证；保留原许可证与第三方声明。本地扩展和文档整理使用了 AI 辅助开发。界面沿用上游 DSA 标识。
+DailyStockAI 是基于 [Daily Stock Analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 二次开发的股票研究与监测系统，支持行情采集、规则选股、分析报告、价格告警和复盘。
+
+上游项目采用 MIT 许可证。本项目保留原许可证、第三方声明和界面中的 DSA 标识。本地扩展和文档整理使用了 AI 辅助开发。
 
 ## 技术栈与架构
 
@@ -77,7 +79,7 @@ Pop-Location
 
 访问 http://127.0.0.1:8000/ ，Ctrl+C 停止。若端口冲突，启动前设置 `$env:WEBUI_PORT = '8765'`。构建会生成 static 目录。需重建时在 `apps/dsa-web` 执行 `npm ci` 和 `npm run build`。依赖保留项目原有平台条件、extras 和带哈希的公开 wheel；约束文件固定这台 Windows/Python 3.12 的直接依赖，未锁定全部间接依赖。安装需要访问依赖仓库。
 
-用 VS Code 打开解压目录。实际密钥、账户及代理应按需在自己的环境配置，不放入源码或公开交付。建议展示顺序：选股配置与覆盖说明 → K 线 → 讲解决策建议和价格告警；历史报告和告警触发仅在拥有真实记录时展示。
+用 VS Code 打开项目目录。请在本地环境中配置密钥、账户及代理，避免将这些信息提交到公开仓库。
 
 ## 后续可优化
 
